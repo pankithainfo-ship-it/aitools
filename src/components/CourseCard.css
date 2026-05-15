@@ -1,0 +1,43 @@
+.course-card {
+  background: var(--surface-alt);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 24px;
+  padding: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.course-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  font-size: 2rem;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.course-copy h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.course-copy p {
+  margin: 0;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.course-meta span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.08);
+}

@@ -1,0 +1,68 @@
+const aiCourses = [
+  {
+    title: 'AI Foundations',
+    emoji: '🤖',
+    category: 'Beginner',
+    duration: '4 weeks',
+    level: 'Foundational',
+    description: 'Learn the fundamentals of artificial intelligence, model types, and real-world applications.',
+  },
+  {
+    title: 'Prompt Engineering',
+    emoji: '🧠',
+    category: 'Intermediate',
+    duration: '3 weeks',
+    level: 'Hands-on',
+    description: 'Master prompt design for chatbots, content generation, and reliable AI output.',
+  },
+  {
+    title: 'AI UX Design',
+    emoji: '🎨',
+    category: 'Intermediate',
+    duration: '3 weeks',
+    level: 'Creative',
+    description: 'Build intuitive AI-powered interfaces and workflows with user-centered design practices.',
+  },
+  {
+    title: 'Machine Learning Ops',
+    emoji: '⚙️',
+    category: 'Advanced',
+    duration: '5 weeks',
+    level: 'Technical',
+    description: 'Deploy, monitor, and scale AI systems using modern MLOps toolchains.',
+  },
+  {
+    title: 'AI Copywriting',
+    emoji: '✍️',
+    category: 'Beginner',
+    duration: '2 weeks',
+    level: 'Practical',
+    description: 'Write faster marketing copy, product descriptions, and social content with AI support.',
+  },
+  {
+    title: 'Visual AI Tools',
+    emoji: '🖼️',
+    category: 'Advanced',
+    duration: '4 weeks',
+    level: 'Creative',
+    description: 'Create images, videos, and visual experiences using the latest AI generation tools.',
+  },
+  {
+    title: 'AI Analytics',
+    emoji: '📊',
+    category: 'Intermediate',
+    duration: '3 weeks',
+    level: 'Data-driven',
+    description: 'Analyze AI-generated insights and build reporting workflows for business decisions.',
+  },
+  {
+    title: 'AI Security',
+    emoji: '🛡️',
+    category: 'Advanced',
+    duration: '4 weeks',
+    level: 'Risk-aware',
+    description: 'Secure AI systems, manage privacy, and understand ethical guardrails for deployment.',
+  },
+]
+
+export default aiCourses

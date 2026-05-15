@@ -1,0 +1,45 @@
+.tool-card {
+  background: var(--surface-alt);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 22px;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.tool-icon {
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  border-radius: 22px;
+}
+
+.tool-card p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.tool-icon.sky { background: #dbeafe; color: #1d4ed8; }
+.tool-icon.teal { background: #ccfbf1; color: #0f766e; }
+.tool-icon.purple { background: #ede9fe; color: #6d28d9; }
+.tool-icon.mint { background: #dcfce7; color: #15803d; }
+.tool-icon.orange { background: #ffedd5; color: #c2410c; }
+.tool-icon.blue { background: #dbeafe; color: #1d4ed8; }
+.tool-icon.rose { background: #fde2e8; color: #be123c; }
+.tool-icon.gold { background: #fef3c7; color: #b45309; }
+.tool-icon.slate { background: #e2e8f0; color: #334155; }
+.tool-icon.violet { background: #ede9fe; color: #4338ca; }
+.tool-icon.cyan { background: #cffafe; color: #0f766e; }
+.tool-icon.indigo { background: #e0e7ff; color: #4338ca; }
+.tool-icon.lime { background: #ecfccb; color: #365314; }
+.tool-icon.navy { background: #e0e7ff; color: #1e3a8a; }
+.tool-icon.magenta { background: #f5d0fe; color: #86198f; }
+.tool-icon.emerald { background: #d1fae5; color: #065f46; }
+.tool-icon.peach { background: #ffedd5; color: #9a3412; }
+.tool-icon.charcoal { background: #e2e8f0; color: #0f172a; }
+.tool-icon.teal-dark { background: #ccfbf1; color: #0f766e; }
+.tool-icon.cobalt { background: #dbeafe; color: #1e40af; }

@@ -1,0 +1,42 @@
+.site-header {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 32px 0 0;
+  color: rgb(70, 70, 138);
+    
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 900;
+  font-size: larger;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  font-size: 0.95rem;
+  color: rgb(112, 26, 89)
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: blue
+}
