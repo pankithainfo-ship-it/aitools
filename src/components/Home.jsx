@@ -6,7 +6,7 @@ export default function Home() {
     <section className="home-section" id="home">
       <div className="home-copy">
       
-        <h1>AI training for teams and creators</h1>
+        <h1>AI training for Students and creators</h1>
         <p>
           Discover practical AI courses, tools, and learning paths that help you
           build smarter workflows and faster product experiences.
